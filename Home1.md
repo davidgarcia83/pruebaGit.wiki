@@ -3,8 +3,4 @@ jajajaja
 
 
 
-
-![](https://pbs.twimg.com/media/DO_cF-kW0AAmptD.jpg:large)
-
-
-asdsafdsdfs
+https://ibb.co/ji40f6
